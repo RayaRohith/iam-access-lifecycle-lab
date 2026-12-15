@@ -1,0 +1,13 @@
+employee_id,application,entitlement,granted_date,last_used
+E1001,FundLedger,fund_ledger_read,2026-01-06,2026-12-12
+E1001,FundLedger,nav_calc,2026-01-06,2026-12-11
+E1002,FundLedger,fund_ledger_read,2025-06-11,2026-12-12
+E1002,FundLedger,nav_approve,2025-06-11,2026-12-10
+E1003,PayHub,payment_create,2026-02-02,2026-12-12
+E1004,PayHub,payment_approve,2024-11-16,2026-12-12
+E1004,PayHub,payment_create,2025-03-01,2026-09-01
+E1005,ReportPortal,client_report_publish,2025-02-01,2026-11-28
+E1005,FundLedger,fund_ledger_read,2025-02-01,2026-11-20
+E1006,FundLedger,fund_ledger_read,2025-08-01,2026-11-25
+E1006,FundLedger,nav_calc,2025-08-01,2026-11-25
+E1006,PayHub,payment_create,2026-12-02,2026-12-12

@@ -1,0 +1,22 @@
+# Role-based access model: job title -> birthright entitlements (least privilege)
+roles:
+  Fund Accountant:        {FundLedger: [fund_ledger_read, nav_calc]}
+  Senior Fund Accountant: {FundLedger: [fund_ledger_read, nav_approve]}
+  Payments Analyst:       {PayHub: [payment_create]}
+  Payments Approver:      {PayHub: [payment_approve]}
+  Reporting Analyst:      {ReportPortal: [client_report_publish]}
+  IAM Administrator:      {IAMConsole: [user_admin]}
+
+# Separation of duties: no single user may hold both entitlements in a pair
+sod_rules:
+  - id: SOD-001
+    description: Create and approve the same payment
+    conflict: [payment_create, payment_approve]
+  - id: SOD-002
+    description: Calculate and approve fund NAV
+    conflict: [nav_calc, nav_approve]
+
+# Access review settings
+review:
+  dormant_days: 60   # flag entitlements unused for this many days
+  as_of: 2026-12-15

@@ -1,0 +1,9 @@
+employee_id,name,department,job_title,manager_id,status,effective_date
+E1001,Alice Grant,Fund Accounting,Fund Accountant,E9001,active,2026-01-05
+E1002,Ben Osei,Fund Accounting,Senior Fund Accountant,E9001,active,2025-06-10
+E1003,Chloe Murray,Payments Operations,Payments Analyst,E9002,active,2026-02-01
+E1004,Dev Patel,Payments Operations,Payments Approver,E9002,active,2024-11-15
+E1005,Erin Walsh,Client Reporting,Reporting Analyst,E9003,leaver,2026-11-30
+E1006,Farid Khan,Payments Operations,Payments Analyst,E9002,mover,2026-12-01
+E1007,Grace Liu,Technology,IAM Administrator,E9004,joiner,2026-12-08
+E1008,Harry Boyd,Fund Accounting,Fund Accountant,E9001,joiner,2026-12-10
